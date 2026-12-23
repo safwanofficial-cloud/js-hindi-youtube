@@ -1,10 +1,11 @@
 // Dates
 
 let myDate = new Date()
-// console.log(myDate.toString());
-// console.log(myDate.toDateString());
-// console.log(myDate.toLocaleString());
-// console.log(typeof myDate);
+// console.log(myDate.toString()); Wed Dec 23 2026 19:26:12 GMT+0000 (Coordinated Universal Time)
+
+// console.log(myDate.toDateString()); //Wed Dec 23 2026
+// console.log(myDate.toLocaleString());  // 12/23/2026, 7:26:12 PM
+// console.log(typeof myDate); // object
 
 // let myCreatedDate = new Date(2023, 0, 23)
 // let myCreatedDate = new Date(2023, 0, 23, 5, 3)
